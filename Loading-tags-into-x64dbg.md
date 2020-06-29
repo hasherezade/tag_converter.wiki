@@ -4,7 +4,7 @@ We cannot load the `.tag` format into x64dbg directly, so first we need to conve
 
 ### Step 1.
 
-Use the tag_converter to convert the tags.
+Use the **tag_converter.exe** to convert the tags.
 ```
 tag_converter.exe <input_file.tag>
 ```
