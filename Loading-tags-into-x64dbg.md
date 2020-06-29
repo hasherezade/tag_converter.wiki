@@ -51,6 +51,6 @@ Sample list looks like this:
 
 ![The bookmark bar](img/bookmarks_list.png)
 
-Now you can walk through the target lines, see them in the original context, and i.e. set breakpoints at them:
+Now you can walk through the tagged lines, see them in the original context, and i.e. set breakpoints at them:
 
 ![The bookmark bar](img/tagged_line.png)
