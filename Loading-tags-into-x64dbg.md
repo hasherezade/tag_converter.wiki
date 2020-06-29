@@ -15,7 +15,7 @@ tag_converter.exe <input_file.tag>
 
 Open your target executable in x64dbg. After you have the target loaded, go to the `Scripts` tab in x64dbg.
 
-![](../img/open_script.png)
+![](img/open_script.png)
 
 `Load Script` -> `Open` -> select the converted file
 
@@ -23,31 +23,30 @@ Open your target executable in x64dbg. After you have the target loaded, go to t
 
 The script is loaded. Make sure that the name of the module used in the script is the same as the name of the application loaded:
 
-![](../img/script_loaded.png)
+![](img/script_loaded.png)
 
 ### Step 4.
 
 Run the script!
 
-![](../img/script_run.png)
+![](img/script_run.png)
 
 If everything went fine, you will get the message `Bookmark set!` in the bottom bar:
 
-![](../img/script_success.png)
+![](img/script_success.png)
 
 ### Step 5.
 
 Now is time to unload the script:
 
-![](../img/script_unload.png)
+![](img/script_unload.png)
 
 ### Step 6.
 
 Your tags have been loaded as bookmarks. Check the bookmarks panel in order to browse them.
 
-![The bookmark bar](../img/bookmarks_bar.png)
+![The bookmark bar](img/bookmarks_bar.png)
 
 Sample list looks like this:
 
-![The bookmark bar](../img/bookmarks_list.png)
-
+![The bookmark bar](img/bookmarks_list.png)
