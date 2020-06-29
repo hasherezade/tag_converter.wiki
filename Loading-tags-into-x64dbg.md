@@ -50,3 +50,7 @@ Your tags have been loaded as bookmarks. Check the bookmarks panel in order to b
 Sample list looks like this:
 
 ![The bookmark bar](img/bookmarks_list.png)
+
+Now you can walk through the target lines and see then in the original context, and i.e. set breakpoints at them:
+
+![The bookmark bar](img/tagged_line.png)
