@@ -13,7 +13,7 @@ tag_converter.exe <input_file.tag>
 
 ### Step 2.
 
-Open your target executable in x64dbg. After you have the target loaded, go to the `Scripts` tab in x64dbg.
+Open your target executable in x64dbg. After you have the target loaded, go to the `Script` tab in x64dbg.
 
 ![](img/open_script.png)
 
