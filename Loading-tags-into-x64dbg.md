@@ -9,7 +9,7 @@ Use the **tag_converter.exe** to convert the tags.
 tag_converter.exe <input_file.tag>
 ```
 
-![](../img/convert.png)
+![](img/convert.png)
 
 ### Step 2.
 
